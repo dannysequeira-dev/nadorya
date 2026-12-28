@@ -3,7 +3,7 @@ name = "nadorya-mcp"
 version = "0.1.0"
 requires-python = ">=3.12,<3.14"
 license = "MIT"
-dependencies = ["mcp==2.0.0", "httpx>=0.28,<1", "nadorya-python-http-client"]
+dependencies = ["mcp==2.2.0", "httpx>=0.28,<1", "nadorya-python-http-client"]
 
 [project.scripts]
 nadorya-mcp = "nadorya_mcp.server:main"
