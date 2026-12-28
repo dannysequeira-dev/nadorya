@@ -1,0 +1,71 @@
+/* NADORYA design tokens — map these into the Neshel-UI theme adapter. */
+:root {
+  --nadorya-brand-indigo: #6954D9;
+  --nadorya-brand-lavender: #A99BFF;
+  --nadorya-brand-teal: #0F9D90;
+  --nadorya-brand-mint: #46D9BF;
+  --nadorya-brand-ink: #121522;
+  --nadorya-brand-cloud: #F7F8FC;
+  --nadorya-font-brand: "Manrope", system-ui, sans-serif;
+  --nadorya-font-ui: "Geist", system-ui, sans-serif;
+  --nadorya-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --nadorya-radius-sm: 6px;
+  --nadorya-radius-md: 10px;
+  --nadorya-radius-lg: 16px;
+}
+:root, [data-theme="light"] {
+  color-scheme: light;
+  --nadorya-background: #F7F8FC;
+  --nadorya-surface: #FFFFFF;
+  --nadorya-surface-subtle: #EDF0F7;
+  --nadorya-primary: #6954D9;
+  --nadorya-on-primary: #FFFFFF;
+  --nadorya-accent: #0F9D90;
+  --nadorya-accent-text: #08786E;
+  --nadorya-text: #121522;
+  --nadorya-text-muted: #626B80;
+  --nadorya-border: #E2E5EF;
+  --nadorya-focus: #6954D9;
+  --nadorya-success: #08786E;
+  --nadorya-warning: #945B05;
+  --nadorya-danger: #B4233A;
+  --nadorya-info: #275DCF;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]):not([data-theme="dark"]) {
+  color-scheme: dark;
+  --nadorya-background: #121522;
+  --nadorya-surface: #1C2031;
+  --nadorya-surface-subtle: #252A3D;
+  --nadorya-primary: #A99BFF;
+  --nadorya-on-primary: #121522;
+  --nadorya-accent: #46D9BF;
+  --nadorya-accent-text: #46D9BF;
+  --nadorya-text: #F7F8FC;
+  --nadorya-text-muted: #A8AFC3;
+  --nadorya-border: #30364B;
+  --nadorya-focus: #A99BFF;
+  --nadorya-success: #46D9BF;
+  --nadorya-warning: #F8C66C;
+  --nadorya-danger: #FF859D;
+  --nadorya-info: #8DB5FF;
+}
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --nadorya-background: #121522;
+  --nadorya-surface: #1C2031;
+  --nadorya-surface-subtle: #252A3D;
+  --nadorya-primary: #A99BFF;
+  --nadorya-on-primary: #121522;
+  --nadorya-accent: #46D9BF;
+  --nadorya-accent-text: #46D9BF;
+  --nadorya-text: #F7F8FC;
+  --nadorya-text-muted: #A8AFC3;
+  --nadorya-border: #30364B;
+  --nadorya-focus: #A99BFF;
+  --nadorya-success: #46D9BF;
+  --nadorya-warning: #F8C66C;
+  --nadorya-danger: #FF859D;
+  --nadorya-info: #8DB5FF;
+}

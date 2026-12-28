@@ -1,0 +1,58 @@
+{
+  "name": "NADORYA",
+  "version": "1.0.0",
+  "brand": {
+    "indigo": "#6954D9",
+    "lavender": "#A99BFF",
+    "teal": "#0F9D90",
+    "mint": "#46D9BF",
+    "ink": "#121522",
+    "cloud": "#F7F8FC"
+  },
+  "themes": {
+    "light": {
+      "background": "#F7F8FC",
+      "surface": "#FFFFFF",
+      "surface-subtle": "#EDF0F7",
+      "primary": "#6954D9",
+      "on-primary": "#FFFFFF",
+      "accent": "#0F9D90",
+      "accent-text": "#08786E",
+      "text": "#121522",
+      "text-muted": "#626B80",
+      "border": "#E2E5EF",
+      "focus": "#6954D9",
+      "success": "#08786E",
+      "warning": "#945B05",
+      "danger": "#B4233A",
+      "info": "#275DCF"
+    },
+    "dark": {
+      "background": "#121522",
+      "surface": "#1C2031",
+      "surface-subtle": "#252A3D",
+      "primary": "#A99BFF",
+      "on-primary": "#121522",
+      "accent": "#46D9BF",
+      "accent-text": "#46D9BF",
+      "text": "#F7F8FC",
+      "text-muted": "#A8AFC3",
+      "border": "#30364B",
+      "focus": "#A99BFF",
+      "success": "#46D9BF",
+      "warning": "#F8C66C",
+      "danger": "#FF859D",
+      "info": "#8DB5FF"
+    }
+  },
+  "typography": {
+    "brand": "Manrope",
+    "ui": "Geist",
+    "mono": "JetBrains Mono"
+  },
+  "radius": {
+    "sm": 6,
+    "md": 10,
+    "lg": 16
+  }
+}
