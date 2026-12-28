@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "vitest": "5.1.2",
-    "@types/node": "24.10.1"
+    "@types/node": "26.6.12"
   },
   "exports": {
     ".": "./src/index.ts"

@@ -89,7 +89,7 @@ Install the following tools (versions pinned in repository configuration):
 | Tool                | Baseline                               |
 | ------------------- | -------------------------------------- |
 | Git                 | Recent stable                          |
-| Node.js             | 24 LTS (24.24.0 in CI)                 |
+| Node.js             | 26 LTS (26.15.1 in CI)                 |
 | pnpm                | 11.25.0                                |
 | Rust                | 1.101.0 via rustup; rustfmt and Clippy |
 | Python              | 3.12                                   |
