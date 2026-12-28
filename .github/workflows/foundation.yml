@@ -57,6 +57,7 @@ jobs:
         with:
           version: "0.13.15"
           require-checksums: true
+          checksum: "0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab"
       - run: uv python install 3.12
       - run: uv sync --locked --all-packages
       - run: uv run --locked --all-packages ruff check .
@@ -83,6 +84,7 @@ jobs:
         with:
           version: "0.13.15"
           require-checksums: true
+          checksum: "0bfe1e1319fcf977189b2cae1e39de6525f9412714a580b5c6d209d03e7dceab"
       - run: npm install --global pnpm@11.25.0
       - run: pnpm install --frozen-lockfile
       - run: rustup show
