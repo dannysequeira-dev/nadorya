@@ -1,0 +1,36 @@
+[project]
+name = "nadorya-workspace"
+version = "0.1.0"
+requires-python = ">=3.12,<3.14"
+dependencies = []
+
+[dependency-groups]
+dev = [
+    "pytest>=9,<10",
+    "ruff>=0.14,<1",
+    "pyright>=1.1,<2",
+]
+
+[tool.uv]
+package = false
+
+[tool.uv.workspace]
+members = ["apps/mcp", "packages/python-http-client"]
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["branding"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["apps/mcp/tests", "packages/python-http-client/tests"]
+
+[tool.pyright]
+include = ["apps/mcp/src", "apps/mcp/tests", "packages/python-http-client/src", "packages/python-http-client/tests"]
+pythonVersion = "3.12"
+typeCheckingMode = "basic"
+venvPath = "."
+venv = ".venv"

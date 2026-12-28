@@ -1,0 +1,19 @@
+[package]
+name = "nadorya-cli"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+clap.workspace = true
+tokio.workspace = true
+nadorya-rust-http-client.workspace = true
+
+[[bin]]
+name = "nadorya"
+path = "src/main.rs"

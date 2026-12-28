@@ -1,0 +1,6 @@
+packages:
+  - apps/web
+  - packages/core
+  - packages/ui
+  - packages/http-client
+  - packages/typescript-config

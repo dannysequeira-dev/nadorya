@@ -1,0 +1,12 @@
+branding/
+pnpm-lock.yaml
+Cargo.lock
+uv.lock
+node_modules/
+.next/
+.turbo/
+target/
+.venv/
+apps/web/public/brand/
+coverage/
+apps/web/src/app/nadorya-brand.generated.css

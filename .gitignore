@@ -1,0 +1,37 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+# Node and frontend
+node_modules/
+.next/
+out/
+dist/
+coverage/
+.turbo/
+*.tsbuildinfo
+next-env.d.ts
+apps/web/public/brand/
+# Rust
+/target/
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.pyright/
+*.egg-info/
+# Local tools, logs, OS, IDE
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
+.playwright/
+test-results/
+playwright-report/
+apps/web/src/app/nadorya-brand.generated.css
